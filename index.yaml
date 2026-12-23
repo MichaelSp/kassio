@@ -6,6 +6,28 @@ entries:
         - kind: changed
           description: Upgraded `postgres` chart dependency to version 0.20.1
     apiVersion: v2
+    appVersion: 2026.12.3
+    created: "2026-12-23T06:33:10.102036171Z"
+    dependencies:
+    - condition: postgres.enabled
+      name: postgres
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.24.1
+    description: A Helm chart for Kubernetes
+    digest: c0234c4a3e567a8fd181028d43f2701a52e709f7f3a596e3e96f2cedae58b607
+    maintainers:
+    - email: 448282+MichaelSp@users.noreply.github.com
+      name: MichaelSp
+    name: home-assistant
+    type: application
+    urls:
+    - https://github.com/MichaelSp/kassio/releases/download/home-assistant-26.14.2/home-assistant-26.14.2.tgz
+    version: 26.14.2
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Upgraded `postgres` chart dependency to version 0.20.1
+    apiVersion: v2
     appVersion: 2026.12.2
     created: "2026-12-17T01:41:11.099444049Z"
     dependencies:
@@ -1491,4 +1513,4 @@ entries:
     urls:
     - https://github.com/MichaelSp/kassio/releases/download/home-assistant-0.1.1/home-assistant-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-17T01:41:11.099765574Z"
+generated: "2026-12-23T06:33:10.102265833Z"
